@@ -28,6 +28,13 @@ const nextConfig = {
     async redirects() {
         return [
             {
+                // Short booking link Lola reads aloud at the end of the demo call
+                // ("positive check dot com slash book"). Temporary so the target can change.
+                source: '/book',
+                destination: 'https://calendly.com/fabio-positivecheck',
+                permanent: false,
+            },
+            {
                 source: '/home',
                 destination: '/',
                 permanent: true,
