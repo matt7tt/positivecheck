@@ -177,6 +177,7 @@ export function PlatformComponent() {
                 <Link href="/how-it-works">HOW IT WORKS</Link>
               </Button>
             </div>
+            <p className="mb-6"><Link href="/blog/how-to-choose-ai-patient-outreach-platform" className="font-semibold text-purple-700 underline">10 questions to ask an AI patient outreach vendor</Link></p>
             <div className="flex flex-wrap justify-center items-center gap-8 text-sm text-purple-100 pt-6 border-t border-white/20">
               <div className="flex items-center gap-2">
                 <Shield className="w-4 h-4" />
@@ -647,6 +648,7 @@ export function PlatformComponent() {
                 <Link href="/contact">CONTACT US</Link>
               </Button>
             </div>
+            <p className="mb-6"><Link href="/blog/how-to-choose-ai-patient-outreach-platform" className="font-semibold text-purple-700 underline">10 questions to ask an AI patient outreach vendor</Link></p>
             <div className="flex flex-wrap justify-center items-center gap-8 text-sm text-gray-500 pt-6 border-t border-gray-100">
               <div className="flex items-center gap-2">
                 <Shield className="w-4 h-4 text-pc-accent-text" />

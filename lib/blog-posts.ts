@@ -82,7 +82,21 @@ export const GLP1_OUTREACH_POST: BlogPost = {
   keywords: ['GLP-1 patient outreach', 'GLP-1 patient retention', 'GLP-1 medication adherence', 'medical weight loss patient engagement', 'automated patient check-ins', 'AI patient outreach', 'GLP-1 side effects check-in', 'refill reminders', 'patient engagement', 'AI care assistant'],
 }
 
+export const OUTREACH_GUIDE_POST: BlogPost = {
+  slug: 'how-to-choose-ai-patient-outreach-platform',
+  title: 'How to Choose an AI Patient Outreach Platform: 10 Questions to Ask Before You Buy',
+  description: 'Comparing AI patient outreach platforms? Ask these 10 questions about HIPAA, patient safety, voice and SMS, EHR integration, pricing, and more.',
+  datePublished: '2026-12-07',
+  dateModified: '2026-12-07',
+  displayDate: 'December 7, 2026',
+  readTime: '12 min read',
+  image: '/images/how-to-choose-ai-patient-outreach-platform.jpg',
+  articleSection: 'Patient Engagement',
+  keywords: ['AI patient outreach platform', 'AI patient engagement platform', 'AI patient calling software'],
+}
+
 export const blogPosts: BlogPost[] = [
+  OUTREACH_GUIDE_POST,
   GLP1_OUTREACH_POST,
   AI_CARE_ASSISTANT_POST,
   AI_PATIENT_CALLS_POST,
