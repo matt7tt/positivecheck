@@ -31,6 +31,7 @@ export default function VendorComparisonsPage() {
         <span className="mt-4 block font-semibold text-purple-700">Read the comparison →</span>
       </Link>
       <p className="mt-8 leading-relaxed text-gray-700">Evaluating how to organize outreach? Explore our <Link href="/resources/compare" className="text-purple-700 underline">care outreach approach comparisons</Link> for program and staffing choices.</p>
+      <p className="mt-6"><Link href="/blog/how-to-choose-ai-patient-outreach-platform" className="font-semibold text-purple-700 underline">10 questions to ask an AI patient outreach vendor</Link></p>
     </main>
     <PublicFooter />
   </>

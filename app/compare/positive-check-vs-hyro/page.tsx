@@ -89,6 +89,7 @@ export default function HyroComparisonPage() {
         <ul className="list-disc space-y-2 pl-5">{sources.map(([href, label]) => <li key={href}><a href={href} className="text-purple-700 underline">{label}</a></li>)}</ul>
       </section>
       <p className="mt-8 text-sm text-gray-500">Written by Positive Check. Updated November 25, 2026.</p>
+      <p className="mt-6"><Link href="/blog/how-to-choose-ai-patient-outreach-platform" className="font-semibold text-purple-700 underline">10 questions to ask an AI patient outreach vendor</Link></p>
     </main>
     <PublicFooter />
   </>
