@@ -54,7 +54,7 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
-    "critters": "^0.0.23",
+    "critters": "npm:beasties@^0.5.7",
     "embla-carousel-react": "^8.6.0",
     "html2canvas": "^1.4.1",
     "input-otp": "^1.4.2",
@@ -69,7 +69,6 @@
     "react-remove-scroll": "^2.6.2",
     "recharts": "^3.1.2",
     "resend": "^6.9.2",
-    "shadcn-ui": "^0.9.3",
     "sonner": "^2.0.7",
     "tailwind-merge": "^2.5.4",
     "tailwindcss-animate": "^1.0.7",
@@ -79,7 +78,11 @@
   "overrides": {
     "postcss": "^8.5.18",
     "sharp": "^0.35.4",
-    "fflate": "^0.8.3"
+    "fflate": "^0.8.3",
+    "file-entry-cache": "^8.0.0",
+    "test-exclude": "^8.0.0",
+    "glob": "^14.0.9",
+    "minimatch@>=7": "^11.0.13"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.0",
