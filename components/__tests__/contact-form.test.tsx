@@ -51,7 +51,7 @@ const mockFetch = global.fetch as jest.MockedFunction<typeof fetch>
 describe('ContactForm', () => {
   beforeEach(() => {
     jest.clearAllMocks()
-    mockFetch.mockClear()
+    mockFetch.mockReset()
   })
 
   it('records only one custom start when focusing multiple fields', async () => {
@@ -92,12 +92,8 @@ describe('ContactForm', () => {
 
   it('shows loading state when submitting', async () => {
     const user = userEvent.setup()
-    mockFetch.mockImplementation(() => 
-      new Promise(resolve => setTimeout(() => resolve({
-        ok: true,
-        json: () => Promise.resolve({}),
-      } as Response), 100))
-    )
+    // Keep this request pending so it cannot trigger a follow-up fetch in another test.
+    mockFetch.mockReturnValueOnce(new Promise<Response>(() => {}))
     
     render(<ContactForm />)
     
