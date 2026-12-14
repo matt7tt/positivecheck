@@ -134,6 +134,9 @@ export default function TCMFaqPage() {
 
           <section className="px-6 py-6 bg-white border-t border-gray-100">
             <div className="max-w-3xl mx-auto text-center">
+              <p className="mb-4 leading-relaxed text-gray-700">
+                When planning follow-up, review <Link href="/solutions/post-discharge-follow-up/post-discharge-contact-timing" className="text-purple-700 underline hover:text-purple-900">when to contact patients after discharge</Link> and <Link href="/solutions/post-discharge-follow-up/30-day-readmission-reduction" className="text-purple-700 underline hover:text-purple-900">how to address readmission risks during the first 30 days</Link>.
+              </p>
               <p className="text-sm text-gray-600">
                 Related glossary entries:{' '}
                 <Link href="/resources/glossary/cpt-99495" className="text-purple-700 underline hover:text-purple-900">CPT 99495</Link>

@@ -59,7 +59,7 @@ export function OutreachGuidePost() {
       <h2>10 questions to ask an AI patient outreach vendor</h2>
       <h3>1. How do you protect patient data, and will you sign a BAA?</h3>
       <p><strong>Why it matters:</strong> AI outreach platforms handle protected health information (PHI): patient names, conditions, medications, call recordings, and transcripts. Under HIPAA, a vendor that handles PHI for you is a <Link href="https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/">business associate</Link> and needs a written agreement with you.</p>
-      <p><strong>A good answer:</strong> The vendor signs a Business Associate Agreement (BAA) before receiving any patient data, has BAAs with its own subcontractors, and can explain its security safeguards in plain terms. A BAA is the starting point, not proof of good security.</p>
+      <p><strong>A good answer:</strong> The vendor signs a <Link href="/resources/glossary/business-associate-agreement">Business Associate Agreement (BAA)</Link> before receiving any patient data, has BAAs with its own subcontractors, and can explain its security safeguards in plain terms. A BAA is the starting point, not proof of good security.</p>
       <p><strong>What to verify:</strong></p>
       <ul>
       <li><strong>Is data encrypted in transit and at rest?</strong></li>
@@ -157,6 +157,7 @@ export function OutreachGuidePost() {
 <tr><td>Clinical boundaries</td><td>Lola gathers information and escalates concerns. Your clinicians make every clinical decision.</td></tr>
 </tbody></table></div>
       <p>Practices can use Lola for <Link href="/solutions">front office</Link> work like new patient leads, scheduling, and reminders, for care management programs like <Link href="/solutions/remote-patient-monitoring">Remote Patient Monitoring</Link> and <Link href="/solutions/chronic-care-management">Chronic Care Management</Link>, or both.</p>
+      <p>Use the scorecard to <Link href="/compare">compare patient outreach vendors</Link> or explore <Link href="/blog/ai-check-in-calls-remote-patient-monitoring">how four platforms handle RPM check-ins</Link>.</p>
       <PostFAQ items={OUTREACH_GUIDE_FAQ} />
       <h2>Don't just compare AI patient outreach platforms. Experience one.</h2>
       <p>The best way to evaluate an AI assistant is from the patient's side. Hear how Lola sounds, ask her an unexpected question, and see how she handles it.</p>
