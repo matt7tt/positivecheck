@@ -405,6 +405,16 @@ export default function RemotePatientMonitoringPage() {
                   </p>
                 </Link>
                 <Link
+                  href="/blog/ai-check-in-calls-remote-patient-monitoring"
+                  className="block bg-white p-6 rounded-lg border border-gray-200 hover:border-purple-400 transition-colors"
+                >
+                  <p className="text-sm text-purple-700 uppercase tracking-wider mb-2">Vendor guide</p>
+                  <h3 className="text-xl font-semibold text-gray-900 mb-2">Compare AI Check-In Vendors for RPM</h3>
+                  <p className="text-gray-600 text-sm leading-relaxed">
+                    Compare how four platforms handle recurring calls, patient readings, and alerts for your care team.
+                  </p>
+                </Link>
+                <Link
                   href="/solutions/remote-patient-monitoring/vs-device-only-monitoring"
                   className="block bg-white p-6 rounded-lg border border-gray-200 hover:border-purple-400 transition-colors"
                 >
