@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title: pageTitle(title), description, images: ['/images/admin-console-dashboard-new.png'] },
 }
 const related = [
+  ['/blog/ai-check-in-calls-remote-patient-monitoring', 'Compare AI Check-In Vendors for RPM'],
   ['/platform', 'Positive Check platform'],
   ['/solutions/remote-patient-monitoring', 'Remote Patient Monitoring'],
   ['/solutions/chronic-care-management', 'Chronic Care Management'],

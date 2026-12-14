@@ -95,7 +95,21 @@ export const OUTREACH_GUIDE_POST: BlogPost = {
   keywords: ['AI patient outreach platform', 'AI patient engagement platform', 'AI patient calling software'],
 }
 
+export const RPM_CHECK_IN_POST: BlogPost = {
+  slug: 'ai-check-in-calls-remote-patient-monitoring',
+  title: 'AI Check-In Calls for Remote Patient Monitoring (RPM): How to Compare Vendors',
+  description: 'Compare AI check-in calls for remote patient monitoring (RPM). See how Positive Check, Hello Patient, Hyro, and Lightbeam differ on clinical outreach and escalation.',
+  datePublished: '2026-12-13',
+  dateModified: '2026-12-13',
+  displayDate: 'December 13, 2026',
+  readTime: '10 min read',
+  image: '/images/ai-check-in-calls-remote-patient-monitoring.jpg',
+  articleSection: 'Remote Patient Monitoring',
+  keywords: ['AI check-in calls for remote patient monitoring', 'AI RPM check-in calls', 'AI voice and SMS outreach for RPM', 'RPM patient engagement software', 'daily AI patient check-in calls', 'Hello Patient alternative', 'Hyro alternative'],
+}
+
 export const blogPosts: BlogPost[] = [
+  RPM_CHECK_IN_POST,
   OUTREACH_GUIDE_POST,
   GLP1_OUTREACH_POST,
   AI_CARE_ASSISTANT_POST,

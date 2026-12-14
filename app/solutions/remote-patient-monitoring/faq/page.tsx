@@ -149,6 +149,9 @@ export default function RPMFaqPage() {
           <section className="px-6 py-12 bg-gray-50">
             <div className="max-w-3xl mx-auto text-center">
               <p className="text-gray-700 mb-4">
+                <Link href="/blog/ai-check-in-calls-remote-patient-monitoring" className="text-purple-700 underline hover:text-purple-900">Compare AI Check-In Vendors for RPM</Link>
+              </p>
+              <p className="text-gray-700 mb-4">
                 For the full Remote Patient Monitoring solution overview,{' '}
                 <Link
                   href="/solutions/remote-patient-monitoring"
