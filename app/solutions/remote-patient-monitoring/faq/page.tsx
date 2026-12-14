@@ -134,6 +134,9 @@ export default function RPMFaqPage() {
 
           <section className="px-6 py-6 bg-white border-t border-gray-100">
             <div className="max-w-3xl mx-auto text-center">
+              <p className="mb-4 leading-relaxed text-gray-700">
+                Before billing, check <Link href="/solutions/remote-patient-monitoring/interactive-communication-requirement" className="text-purple-700 underline hover:text-purple-900">what counts as interactive communication</Link> and review the <Link href="/blog/2026-rpm-cpt-codes" className="text-purple-700 underline hover:text-purple-900">2026 RPM billing codes</Link>. For device workflows, <Link href="/solutions/remote-patient-monitoring/vs-device-only-monitoring" className="text-purple-700 underline hover:text-purple-900">compare device-only monitoring with AI check-ins</Link>.
+              </p>
               <p className="text-sm text-gray-600">
                 Related glossary entries:{' '}
                 <Link href="/resources/glossary/cpt-99457" className="text-purple-700 underline hover:text-purple-900">CPT 99457</Link>

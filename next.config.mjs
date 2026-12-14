@@ -50,6 +50,16 @@ const nextConfig = {
                 permanent: true,
             },
             {
+                source: '/blog/signs-loved-one-',
+                destination: '/blog/senior-phone-check-ins-mental-health-safety-benefits',
+                permanent: true,
+            },
+            {
+                source: '/blog/signs-loved-one-needs-caregiver-check-in',
+                destination: '/blog/senior-phone-check-ins-mental-health-safety-benefits',
+                permanent: true,
+            },
+            {
                 source: '/blog/checking-in-on-seniors',
                 destination: '/blog/importance-of-checking-in-care-communities',
                 permanent: true,

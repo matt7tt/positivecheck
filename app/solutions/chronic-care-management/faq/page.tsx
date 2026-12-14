@@ -135,6 +135,9 @@ export default function CCMFaqPage() {
 
           <section className="px-6 py-6 bg-white border-t border-gray-100">
             <div className="max-w-3xl mx-auto text-center">
+              <p className="mb-4 leading-relaxed text-gray-700">
+                For a new CCM program, review the <Link href="/solutions/chronic-care-management/2-chronic-conditions-requirement" className="text-purple-700 underline hover:text-purple-900">two-condition eligibility criteria</Link>, check <Link href="/solutions/chronic-care-management/20-minutes-monthly-requirement" className="text-purple-700 underline hover:text-purple-900">which activities count toward 20 minutes</Link>, and <Link href="/solutions/chronic-care-management/vs-in-house-care-coordinators" className="text-purple-700 underline hover:text-purple-900">compare staffing options</Link>.
+              </p>
               <p className="text-sm text-gray-600">
                 Related glossary entries:{' '}
                 <Link href="/resources/glossary/cpt-99490" className="text-purple-700 underline hover:text-purple-900">CPT 99490</Link>
