@@ -111,6 +111,7 @@ For practice managers evaluating calls and SMS from the first inquiry through ap
 
 Feed: https://www.positivecheck.com/feed.xml
 
+- [“We Already Have a Virtual Assistant”: Why AI Receptionists and Patient Check-Ins Do Different Jobs](https://www.positivecheck.com/blog/virtual-assistant-vs-patient-check-ins)
 - [AI Check-In Calls for Remote Patient Monitoring (RPM): How to Compare Vendors](https://www.positivecheck.com/blog/ai-check-in-calls-remote-patient-monitoring)
 - [How to Choose an AI Patient Outreach Platform: 10 Questions to Ask Before You Buy](https://www.positivecheck.com/blog/how-to-choose-ai-patient-outreach-platform)
 - [AI patient outreach for GLP-1 clinics](https://www.positivecheck.com/blog/ai-patient-outreach-glp-1-clinics): How AI check-ins, side effect questions, refill and shipment updates, and appointment reminders keep GLP-1 patients enrolled.

@@ -40,7 +40,7 @@ describe('RPM check-in vendor comparison', () => {
   })
 
   it('appears on the blog and listed in the sitemap', () => {
-    expect(listedPosts[0]).toBe(post)
+    expect(listedPosts).toContain(post)
     expect(sitemap()).toContainEqual(expect.objectContaining({ url: `https://www.positivecheck.com/blog/${post.slug}` }))
   })
 })
