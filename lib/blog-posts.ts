@@ -108,7 +108,21 @@ export const RPM_CHECK_IN_POST: BlogPost = {
   keywords: ['AI check-in calls for remote patient monitoring', 'AI RPM check-in calls', 'AI voice and SMS outreach for RPM', 'RPM patient engagement software', 'daily AI patient check-in calls', 'Hello Patient alternative', 'Hyro alternative'],
 }
 
+export const VIRTUAL_ASSISTANT_POST: BlogPost = {
+  slug: 'virtual-assistant-vs-patient-check-ins',
+  title: '“We Already Have a Virtual Assistant”: Why AI Receptionists and Patient Check-Ins Do Different Jobs',
+  description: 'AI receptionists book appointments. AI patient outreach keeps patients engaged between visits. Learn how recurring-care clinics can benefit from both.',
+  datePublished: '2026-12-30',
+  dateModified: '2026-12-30',
+  displayDate: 'December 30, 2026',
+  readTime: '6 min read',
+  image: '/images/virtual-assistant-vs-patient-check-ins.jpg',
+  articleSection: 'Patient Engagement',
+  keywords: ['AI receptionist vs. patient outreach', 'medical virtual assistant', 'AI scheduling assistant', 'patient check-in calls', 'patient retention for cash-pay clinics'],
+}
+
 export const blogPosts: BlogPost[] = [
+  VIRTUAL_ASSISTANT_POST,
   RPM_CHECK_IN_POST,
   OUTREACH_GUIDE_POST,
   GLP1_OUTREACH_POST,
